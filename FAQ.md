@@ -61,7 +61,7 @@ Read more about :
 
 Getting lots of bug reports is crucial to making BridJ better, so we'd like to encourage you to file issues as you find them without worrying too much about the contents : it's often better for us to have an incomplete report than no report at all, and anyway we'll let you know very politely if your issue comes from a misuse rather than a bug in BridJ.
 
-Here's the issue tracker : [NativeLibs4Java's Issues on GitHub](https://github.com/ochafik/nativelibs4java/issues).
+Here's the [issue tracker](https://github.com/nativelibs4java/BridJ/issues).
 
 And here's a guide on How to Submit Bugs.
 
@@ -87,7 +87,7 @@ On [NativeLibs4Java's mailing-list](http://groups.google.com/group/nativelibs4ja
 
 ## What is BridJ's development status ?
 
-Please read the [Change Log](https://github.com/ochafik/nativelibs4java/blob/master/libraries/Runtime/BridJ/CHANGELOG) and have a look at the CurrentState page.
+Please read the [Change Log](https://github.com/nativelibs4java/BridJ/blob/master/CHANGELOG.md) and have a look at the [CurrentState](./CurrentState) page.
 
 ## What platforms does BridJ support ?
 
