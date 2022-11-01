@@ -10,15 +10,18 @@ It bridges Java's gap when it comes to native-world interoperability.
 
 For instance, you can allocate a `new float[10]` almost as in C++ :  
 
+```c++
     void someFunc(float* values);
 
     float* array = new float[10];
     float value = array[4];
     someFunc(array);
     delete[] array;
+```
 
 Scala code :  
 
+```scala
     import org.bridj.Pointer._
     ...
     @native def someFunc(values: Pointer[Float]): Unit
@@ -29,9 +32,11 @@ Scala code :
 
     // optional : will be eventually called by the Garbage Collector
     array.release 
+```
 
 Java code :  
 
+```java
     import org.bridj.Pointer;
     import static org.bridj.Pointer.*;
     ...
@@ -41,15 +46,16 @@ Java code :
     float value = array.get(4);
     someFunc(values);
     array.release();
+```
 
 Read more about :
-* Pointers
-* TypeMapping
-* CLanguage
-* CPlusPlus
-* COM
-* Design
-* Using BridJ with Scala
+* [Pointers](./Pointers)
+* [TypeMapping](./TypeMapping)
+* [CLanguage](./CLanguage)
+* [CPlusPlus](./CPlusPlus)
+* [COM](./COM)
+* [Design](./Design)
+* [Using BridJ with Scala](./Using BridJ with Scala)
 
 ## I found a bug in BridJ ! Where do I report it ?
 
