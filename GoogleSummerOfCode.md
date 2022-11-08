@@ -6,7 +6,7 @@ We describe here some of the projects on which we would love to mentor students 
 
 
 
-Please also see the [CurrentState] page for a list of features either in progress or planned, and the [HowToHelp HowToHelp](./CurrentState.md) for more general ideas on how to help the BridJ / NativeLibs4Java / JNAerator projects.
+Please also see the [CurrentState] page for a list of features either in progress or planned, and the [HowToHelp HowToHelp](./CurrentState) for more general ideas on how to help the BridJ / NativeLibs4Java / JNAerator projects.
 
 ##  Objective-C support 
 
@@ -39,7 +39,7 @@ Setting the `-Dorg.bridj.shadow=log` Java property will install a logging hooks 
 
 ##  JNA to BridJ Converter 
 
-Using the [compiler API](./Eclipse.md) (also see [https://publib.boulder.ibm.com/infocenter/iadthelp/v6r0/index.jsp?topic=/org.eclipse.jdt.doc.isv/guide/jdt_api_manip.htm here](https://www.jarvana.com/jarvana/view/org/eclipse/jdt/doc/isv/3.2.1-r321_v20060907/isv-3.2.1-r321_v20060907.jar!/reference/api/org/eclipse/jdt/core/dom/AST.html)), one could create a Java code converter between JNA and BridJ client code to *convert existing JNA bindings to BridJ bindings* (please note that with JNAerator it is trivial to create BridJ bindings from scratch, though).
+Using the [compiler API](./Eclipse) (also see [https://publib.boulder.ibm.com/infocenter/iadthelp/v6r0/index.jsp?topic=/org.eclipse.jdt.doc.isv/guide/jdt_api_manip.htm here](https://www.jarvana.com/jarvana/view/org/eclipse/jdt/doc/isv/3.2.1-r321_v20060907/isv-3.2.1-r321_v20060907.jar!/reference/api/org/eclipse/jdt/core/dom/AST.html)), one could create a Java code converter between JNA and BridJ client code to *convert existing JNA bindings to BridJ bindings* (please note that with JNAerator it is trivial to create BridJ bindings from scratch, though).
 
 As JNA does not use generics and BridJ does, some amount of type inference will be needed, and in general pattern matching on the Java DOM will be used.
 
@@ -55,7 +55,7 @@ Using the BridJ modular architecture, the ultimate goal is to have C# / CLR clas
 
 Dark points are around mixed GC interaction (GC from the JVM vs. .NET GC), crossed inheritance and bridge performance.
 
-The [ASM](./Java.md) and [https://msdn.microsoft.com/en-us/library/system.reflection.emit.aspx .NET Emit](https://asm.ow2.org/) frameworks will also be put to high use.
+The [ASM](./Java) and [https://msdn.microsoft.com/en-us/library/system.reflection.emit.aspx .NET Emit](https://asm.ow2.org/) frameworks will also be put to high use.
 
 ##  C++ to Java Converter (STARTED) 
 

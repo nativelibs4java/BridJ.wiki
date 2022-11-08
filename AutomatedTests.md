@@ -5,7 +5,7 @@
 
 BridJ has grown big and there are many things to test.
 
-If you [build BridJ from sources](./Build.md), you can run a given test `MyTest` with `mvn test -Dtest=MyTest`.
+If you [build BridJ from sources](./Build), you can run a given test `MyTest` with `mvn test -Dtest=MyTest`.
 
 ### `PointerTest` and `TypedPointersTest`
 
@@ -81,7 +81,7 @@ Makes sure the generated functions return what we expect (result based on input 
 
 ### Running Cobertura
 
-It's easy to create a test coverage report by yourself if you [build BridJ from sources](./Build.md) :
+It's easy to create a test coverage report by yourself if you [build BridJ from sources](./Build) :
 ```bash
 mvn cobertura:cobertura site
 ```

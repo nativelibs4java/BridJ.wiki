@@ -14,9 +14,9 @@ Olivier Chafik (author of [BridJ](https://github.com/nativelibs4java/BridJ), [JN
   * Jeff Palmer : moderation of [the mailing list](https://groups.google.com/group/nativelibs4java) and support to JavaCL users
   * [Bob Boothby](https://bbboblog.blogspot.com/) : Mandelbrot demo in JavaCL
   * [Samuel Audet](https://www.ok.ctrl.titech.ac.jp/~saudet/) : advice + support to JavaCL users
-  * Countless bug reporters on both the [issue tracker](./NativeLibs4Java.md) and the [https://github.com/nativelibs4java/JNAeratorissues/list?can=1&sort=reporter&colspec=Reporter+Status+Summary JNAerator issue tracker](https://code.google.com/p/nativelibs4java/issues/list?can=1&sort=reporter&colspec=Reporter+Status+Summary).
+  * Countless bug reporters on both the [issue tracker](./NativeLibs4Java) and the [https://github.com/nativelibs4java/JNAeratorissues/list?can=1&sort=reporter&colspec=Reporter+Status+Summary JNAerator issue tracker](https://code.google.com/p/nativelibs4java/issues/list?can=1&sort=reporter&colspec=Reporter+Status+Summary).
 
-[Wonder how to help ? Read this page !](./HowToHelp.md)
+[Wonder how to help ? Read this page !](./HowToHelp)
 
 ##  Generous donors 
 

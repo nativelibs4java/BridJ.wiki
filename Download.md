@@ -2,7 +2,7 @@
 
 
 It is advised to use Maven or sbt to manage dependencies automatically.
-  * Download JARs : [Section](./Downloads.md) or [https://nativelibs4java.sourceforge.net/maven/com/nativelibs4java/bridj/ Binary snapshots](https://code.google.com/p/bridj/downloads/list)
+  * Download JARs : [Section](./Downloads) or [https://nativelibs4java.sourceforge.net/maven/com/nativelibs4java/bridj/ Binary snapshots](https://code.google.com/p/bridj/downloads/list)
   * Use with Maven :
 ```xml
 <repositories>
@@ -31,4 +31,4 @@ class Project(info: ProjectInfo) extends DefaultProject(info)
 }
 ```
 
-[can try BridJ quickly](./You.md) through [JNAerator](https://github.com/nativelibs4java/JNAerator) (just select "BridJ" in the "Runtime" combobox).
+[can try BridJ quickly](./You) through [JNAerator](https://github.com/nativelibs4java/JNAerator) (just select "BridJ" in the "Runtime" combobox).

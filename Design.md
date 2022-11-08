@@ -15,10 +15,10 @@ Performance :
   * Assembler-optimized calls in some simple cases on select plaforms (see details below)
 
 Usability :
-  * [Pointer](./Pointers.md) class behaves pretty much like C pointers (automatic translation is trivial)
-  * [Enums](./TypeMapping.md) are typed while letting users combine them as flags
-  * [Create a C++ object](./CPlusPlus.md) with `new MyCPPObject()`, subclass it with `new MyCPPObject() { public void myOverriddenMethod() {} }`...
-  * [Structs](./TypeMapping.md) have chainable setters : `new MyStruct().a(10).b(12)`
+  * [Pointer](./Pointers) class behaves pretty much like C pointers (automatic translation is trivial)
+  * [Enums](./TypeMapping) are typed while letting users combine them as flags
+  * [Create a C++ object](./CPlusPlus) with `new MyCPPObject()`, subclass it with `new MyCPPObject() { public void myOverriddenMethod() {} }`...
+  * [Structs](./TypeMapping) have chainable setters : `new MyStruct().a(10).b(12)`
 
 ##  Assembler optimizations 
 

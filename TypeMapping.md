@@ -19,7 +19,7 @@ With BridJ, mapping was kept to its simplest form : if a type is a pointer, it w
 
 Note that while NIO buffers are not allowed in bindings (`Pointer<Integer>` must be used rather than `IntBuffer`, unlike with JNA), it is trivial to create pointers out of buffers (see `Pointer.pointerToBuffer(Buffer)`, `Pointer.pointerToInts(IntBuffer)`...) and the other way around (`Pointer.getBuffer()`, `Pointer.getIntBuffer()`...).
 
-Please make sure to also read the [FAQ](./FAQ.md)
+Please make sure to also read the [FAQ](./FAQ)
 
 ##  Structs 
 

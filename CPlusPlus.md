@@ -1,7 +1,7 @@
 # C++ support in BridJ
 
 
-Also read [CurrentState] and [TypeMapping TypeMapping](./CurrentState.md) for more details.
+Also read [CurrentState] and [TypeMapping TypeMapping](./CurrentState) for more details.
 
 ##  Example of C++ class 
 
@@ -37,7 +37,7 @@ public static class TestClass extends CPPObject {
 
 ###  Supported platforms 
 
-All of BridJ's supported platforms (see [CurrentState](./CurrentState.md)).
+All of BridJ's supported platforms (see [CurrentState](./CurrentState)).
 
 ##  Language support 
 

@@ -8,7 +8,7 @@ Please read through the [Pointer class' Javadoc](https://nativelibs4java.sourcef
 In BridJ, each pointer exposes the following data :
   * a peer, which is the long value of the memory address it points to. It is never equal to zero (the NULL pointer is represented with the Java null value).
   * a target type, which is null for `Pointer<?>` instances and Integer.class for `Pointer<Integer>` instances.
-  * a byte order (as for [buffers](./NIO.md)), which states whether data will be read from this pointer in [https://en.wikipedia.org/wiki/Endianness big endian or little endian](https://download.oracle.com/docs/cd/E17409_01/javase/6/docs/api/java/nio/ByteBuffer.html) mode
+  * a byte order (as for [buffers](./NIO)), which states whether data will be read from this pointer in [https://en.wikipedia.org/wiki/Endianness big endian or little endian](https://download.oracle.com/docs/cd/E17409_01/javase/6/docs/api/java/nio/ByteBuffer.html) mode
 
 ##  Reading / Writing data 
 

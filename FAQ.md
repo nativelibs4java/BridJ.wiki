@@ -3,7 +3,7 @@
 
 ##  What is BridJ ? 
 
-BridJ is a library that lets you call [C], [CPlusPlus C++] and [ObjectiveC Objective-C](./CLanguage.md) libraries from Java as if you were writing native code. It is a recent alternative to [JNA](https://jna.dev.java.net).
+BridJ is a library that lets you call [C], [CPlusPlus C++] and [ObjectiveC Objective-C](./CLanguage) libraries from Java as if you were writing native code. It is a recent alternative to [JNA](https://jna.dev.java.net).
 
 With the help of [JNAerator], it provides [TypeMapping clean and unambiguous mappings](https://github.com/nativelibs4java/JNAerator) to C/C++ code and a very straightforward and highly typed API to manipulate pointers, classes, structs, unions...
 
@@ -25,7 +25,7 @@ Scala code :
 ```scala
 import org.bridj.Pointer._
 ...
-@native def someFunc(values: Pointer[Float](./Float.md)): Unit
+@native def someFunc(values: Pointer[Float](./Float)): Unit
 ...
 val array = allocateFloats(10)
 val value = array(4)
@@ -50,21 +50,21 @@ array.release();
 ```
 
 Read more about :
-  * [Pointers](./Pointers.md)
-  * [TypeMapping](./TypeMapping.md)
-  * [CLanguage](./CLanguage.md)
-  * [CPlusPlus](./CPlusPlus.md)
-  * [COM](./COM.md)
-  * [Design](./Design.md)
-  * [Using BridJ with Scala](./BridJAndScala.md)
+  * [Pointers](./Pointers)
+  * [TypeMapping](./TypeMapping)
+  * [CLanguage](./CLanguage)
+  * [CPlusPlus](./CPlusPlus)
+  * [COM](./COM)
+  * [Design](./Design)
+  * [Using BridJ with Scala](./BridJAndScala)
 
 ##  Why another interop library ? 
 
-In three words : [C++, Performance and Usability](./Design.md)
+In three words : [C++, Performance and Usability](./Design)
 
 ##  What is BridJ's development status ? 
 
-Please read [CurrentState](./CurrentState.md)
+Please read [CurrentState](./CurrentState)
 
 ##  What platforms does BridJ support ? 
 
@@ -73,7 +73,7 @@ Please read [CurrentState](./CurrentState.md)
   * Mac OS X (x86, x64, ppc)
   * Solaris 10 (x86... soon x64 and sparc)
 
-... with plans for FreeBSD ([help and / or test hardward welcome](./CreditsAndLicense.md))
+... with plans for FreeBSD ([help and / or test hardward welcome](./CreditsAndLicense))
 
 ##  BridJ hangs with 100% CPU usage ! 
 
@@ -88,15 +88,15 @@ Only Windows x86 has different calling conventions, so `@Convention` annotations
 
 ##  Can I build BridJ from sources ? 
 
-Sure, please read [Build](./Build.md).
+Sure, please read [Build](./Build).
 
 ##  What is BridJ's license ? 
 
-BridJ is [dual-licensed under a very liberal BSD license and the very liberal Apache 2.0 license](./CreditsAndLicense.md).
+BridJ is [dual-licensed under a very liberal BSD license and the very liberal Apache 2.0 license](./CreditsAndLicense).
 
 ##  How can I help ? 
 
-Please read [HowToHelp](./HowToHelp.md).
+Please read [HowToHelp](./HowToHelp).
 
 ##  What are BridJ's runtime dependencies ? 
 
@@ -104,7 +104,7 @@ BridJ is released as a self-contained JAR.
 
 However, it includes a copy of the [ASM] library and its native library are statically linked with a modified version of [https://dyncall.org Dyncall](https://asm.ow2.org/).
 
-More details here : [CreditsAndLicense](./CreditsAndLicense.md).
+More details here : [CreditsAndLicense](./CreditsAndLicense).
 
 ##  How do I bind C / C++ function / struct / class / type XXX with BridJ ? 
 
@@ -120,14 +120,14 @@ On [NativeLibs4Java's mailing-list](https://groups.google.com/group/nativelibs4j
 
 Things BridJ aims at doing better than JNA :
   * BridJ is BSD-licensed (while JNA is LGPL)
-  * [Supports C++](./CPlusPlus.md) (really : virtual methods, inheritance, templates...)
+  * [Supports C++](./CPlusPlus) (really : virtual methods, inheritance, templates...)
   * Vastly better structs : lightweight, fast (one or two orders of magnitude faster to create), without any data duplication
   * Better performance for most function calls : 
     * Direct mode is the default
     * Some calls are optimized with assembly code to reach near-JNI performance
-  * [Supports COM](./COM.md) (special case of C++ support) : lets you use "real" Windows APIs (IShellFolder, ITaskBarList3...)
-  * [Cleaner API](./TypeMapping.md) with Java 1.5 generics : 
-    * [Iterable and typed `Pointer<T>`](./Pointers.md)
+  * [Supports COM](./COM) (special case of C++ support) : lets you use "real" Windows APIs (IShellFolder, ITaskBarList3...)
+  * [Cleaner API](./TypeMapping) with Java 1.5 generics : 
+    * [Iterable and typed `Pointer<T>`](./Pointers)
 ```java
 import static org.bridj.Pointer.*;
 ...

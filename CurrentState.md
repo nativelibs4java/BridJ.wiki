@@ -22,9 +22,9 @@ Binaries are currently available and routinely tested for the following platform
   * C++ classes subclassing from Java (override virtual C++ methods from Java !)
   * lazy signatures annotation support (exact symbols are optional)
   * Call C callbacks from Java and call Java-implemented callbacks from C
-  * Complete [Pointers](./Pointers.md) API (with typed opaque pointers, array accessible + iterable reified generic Pointer base class...)
+  * Complete [Pointers](./Pointers) API (with typed opaque pointers, array accessible + iterable reified generic Pointer base class...)
   * Type-safe enums (ValuedEnum + [FlagSet](https://nativelibs4java.sourceforge.net/bridj/api/stable/org/bridj/FlagSet.html) classes) : unifies singleton and multi-flags patterns
-  * [COM](./COM.md) object creation and calls, with some support for the VARIANT type
+  * [COM](./COM) object creation and calls, with some support for the VARIANT type
   * lightweight and fast structs (no memory duplication nor update issues between Java and the native side), with unions and sub-structs
   * [Getting the native handler to an AWT Component's peer](https://nativelibs4java.sourceforge.net/bridj/api/stable/org/bridj/jawt/JAWTUtils.html)
   * Dynamic function pointers casting (see Pointer.asDynamicFunction)
@@ -43,7 +43,7 @@ Binaries are currently available and routinely tested for the following platform
 
 ##  Planned features 
 
-(also see [GoogleSummerOfCode](./GoogleSummerOfCode.md) for projects on which we'd love to receive help, from students or passionate individuals)
+(also see [GoogleSummerOfCode](./GoogleSummerOfCode) for projects on which we'd love to receive help, from students or passionate individuals)
 
   * pass and return structs by value
   * C++ templates typedefs : `typedef WImageC<uchar, 1>        WImage1_b;` (JNAerator should create WImage1_b with the correct constructor).

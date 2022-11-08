@@ -3,9 +3,9 @@
 
 ##  Introduction 
 
-BridJ is an ambitious project that aims at becoming the ultimate free interop library for Java (free as in freedom and beer : [BSD-licensed](./CreditsAndLicense.md)).
+BridJ is an ambitious project that aims at becoming the ultimate free interop library for Java (free as in freedom and beer : [BSD-licensed](./CreditsAndLicense)).
 
-BridJ and JNAerator are mainly developed by a [individual](./single.md) but they also have a handful of occasional committers and received [CreditsAndLicense many contributions](https://ochafik.com) in the form of bug reports and suggestions.
+BridJ and JNAerator are mainly developed by a [individual](./single) but they also have a handful of occasional committers and received [CreditsAndLicense many contributions](https://ochafik.com) in the form of bug reports and suggestions.
 
 Even if you're not a programmer you're welcome to contribute to these projects, and we'll be happy to help you with your contribution.
 
@@ -16,11 +16,11 @@ If any item rings a bell,
 
 ##  New projects 
 
-See [GoogleSummerOfCode](./GoogleSummerOfCode.md) for details on some ambitious sub-project that will likely not see the light of day without your help.
+See [GoogleSummerOfCode](./GoogleSummerOfCode) for details on some ambitious sub-project that will likely not see the light of day without your help.
 
 ##  Bug Fixes and Enhancements 
 
-There are [Many](./Issues.md), just waiting for you.
+There are [Many](./Issues), just waiting for you.
 
 ##  Graphics 
 
