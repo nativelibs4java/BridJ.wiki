@@ -1,7 +1,7 @@
 # Current State of the BridJ project
 
 
-Display [the CHANGELOG](http://code.google.com/p/nativelibs4java/source/browse/trunk/libraries/Runtime/BridJ/CHANGELOG)
+Display [the CHANGELOG](https://github.com/nativelibs4java/BridJ/blob/master//CHANGELOG)
 
 ##  Supported Platforms 
 
@@ -16,17 +16,17 @@ Binaries are currently available and routinely tested for the following platform
 ##  Working Features 
 
   * thread-safe design (including reentrant calls)
-  * [JNAerator](http://jnaerator.googlecode.com/) support on par with JNA's
+  * [JNAerator](https://github.com/nativelibs4java/JNAerator) support on par with JNA's
   * C functions calls with __cdecl and __stdcall conventions (including varargs support)
   * C++ constructors, method calls and destructors (including virtual methods, __thiscall and __stdcall conventions)
   * C++ classes subclassing from Java (override virtual C++ methods from Java !)
   * lazy signatures annotation support (exact symbols are optional)
   * Call C callbacks from Java and call Java-implemented callbacks from C
   * Complete [Pointers](./Pointers.md) API (with typed opaque pointers, array accessible + iterable reified generic Pointer base class...)
-  * Type-safe enums (ValuedEnum + [FlagSet](http://nativelibs4java.sourceforge.net/bridj/api/stable/org/bridj/FlagSet.html) classes) : unifies singleton and multi-flags patterns
+  * Type-safe enums (ValuedEnum + [FlagSet](https://nativelibs4java.sourceforge.net/bridj/api/stable/org/bridj/FlagSet.html) classes) : unifies singleton and multi-flags patterns
   * [COM](./COM.md) object creation and calls, with some support for the VARIANT type
   * lightweight and fast structs (no memory duplication nor update issues between Java and the native side), with unions and sub-structs
-  * [Getting the native handler to an AWT Component's peer](http://nativelibs4java.sourceforge.net/bridj/api/stable/org/bridj/jawt/JAWTUtils.html)
+  * [Getting the native handler to an AWT Component's peer](https://nativelibs4java.sourceforge.net/bridj/api/stable/org/bridj/jawt/JAWTUtils.html)
   * Dynamic function pointers casting (see Pointer.asDynamicFunction)
   * Enumeration of shared libraries symbols (w/ demangling) and resolution of libraries paths (including support for GNU LD scripts)
 
@@ -50,7 +50,7 @@ Binaries are currently available and routinely tested for the following platform
   * COM JNAeration : need to parse __declspec(uuid("xxx"))
   * *some* amount of built-in support for STL types (strings and vector at least, in debug/release mode, for GNU's STL, STLPort and MS VC++9's STL)
   * Full MFC Runtime (with annotations-based message map creation)
-  * Mono/CLR interop (see [my previous hack](http://ochafik.free.fr/blog/?p=165))
+  * Mono/CLR interop (see [my previous hack](https://ochafik.free.fr/blog/?p=165))
   * MS/.NET interop
   * reverse-engineering helper (struct sizes guesses can be eased up a bit, and there's already a good demangler)
 

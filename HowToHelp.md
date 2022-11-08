@@ -5,14 +5,14 @@
 
 BridJ is an ambitious project that aims at becoming the ultimate free interop library for Java (free as in freedom and beer : [BSD-licensed](./CreditsAndLicense.md)).
 
-BridJ and JNAerator are mainly developed by a [individual](./single.md) but they also have a handful of occasional committers and received [CreditsAndLicense many contributions](http://ochafik.com) in the form of bug reports and suggestions.
+BridJ and JNAerator are mainly developed by a [individual](./single.md) but they also have a handful of occasional committers and received [CreditsAndLicense many contributions](https://ochafik.com) in the form of bug reports and suggestions.
 
 Even if you're not a programmer you're welcome to contribute to these projects, and we'll be happy to help you with your contribution.
 
 This page details some ways you can help us.
 
 If any item rings a bell, 
-[let's discuss it](http://groups.google.fr/group/nativelibs4java).
+[let's discuss it](https://groups.google.fr/group/nativelibs4java).
 
 ##  New projects 
 
@@ -36,4 +36,4 @@ What refrains me from porting it to Solaris (sparcv8, sparcv9) or FreeBSD is I d
 
 In the case of hardware lending, I can guarantee return of the hardware if we negociate the associated costs.
 
-<a href="http://sourceforge.net/donate/index.php?group_id=266856"><img src="http://images.sourceforge.net/images/project-support.jpg" width="88" height="32" border="0" alt="Donate money to BridJ / JNAerator" /></a>
+<a href="https://sourceforge.net/donate/index.php?group_id=266856"><img src="https://images.sourceforge.net/images/project-support.jpg" width="88" height="32" border="0" alt="Donate money to BridJ / JNAerator" /></a>

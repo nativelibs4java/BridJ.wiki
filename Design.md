@@ -3,7 +3,7 @@
 
 ##  Introduction 
 
-[JNA] made it trivial to access to native libraries from Java. Together with [http://code.google.com/p/jnaerator/ JNAerator], it effectively lowered the entry cost of native developments, when compared to [http://en.wikipedia.org/wiki/Java_Native_Interface JNI](http://jna.dev.java.net/).
+[JNA] made it trivial to access to native libraries from Java. Together with [https://github.com/nativelibs4java/JNAerator JNAerator], it effectively lowered the entry cost of native developments, when compared to [https://en.wikipedia.org/wiki/Java_Native_Interface JNI](https://jna.dev.java.net/).
 
 However, JNA was designed in the pre-Java 1.5 era and has made some design choices that hinder both performance and usability.
 
@@ -22,7 +22,7 @@ Usability :
 
 ##  Assembler optimizations 
 
-These optimization are turned on when all conditions are met, which might be rarely or never (please read [http://code.google.com/p/jnaerator/wiki/Reification] for how to generate optimizable and OO-looking methods out of plain old C functions).
+These optimization are turned on when all conditions are met, which might be rarely or never (please read [https://github.com/nativelibs4java/JNAeratorwiki/Reification] for how to generate optimizable and OO-looking methods out of plain old C functions).
 
 Without these optimizations, BridJ's performance is about the same as JNA in direct mode (without structs, where BridJ is much faster). With the optimizations, BridJ is about 10% slower than pure JNI, that is 5x faster than JNA in direct mode.
 

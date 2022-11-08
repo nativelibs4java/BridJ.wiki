@@ -3,18 +3,18 @@
 
 ##  Main author 
 
-Olivier Chafik (author of [BridJ], [http://code.google.com/p/jnaerator/ JNAerator], [http://code.google.com/p/javacl/ JavaCL] and [http://code.google.com/p/scalacl/ ScalaCL](http://code.google.com/p/bridj/))
-  * [Blog : Ché zOlive](http://ochafik.free.fr/blog/)
-  * [Twitter : @ochafik](http://twitter.com/ochafik)
+Olivier Chafik (author of [BridJ](https://github.com/nativelibs4java/BridJ), [JNAerator](https://github.com/nativelibs4java/JNAerator), [JavaCL](https://github.com/nativelibs4java/JavaCL) and [ScalaCL](https://github.com/nativelibs4java/ScalaCL))
+  * [Blog : Ché zOlive](https://ochafik.com/blog/)
+  * [Twitter : @ochafik](https://twitter.com/ochafik)
 
 ##  Contributors 
   
-  * [Rémi Emonet](http://twitter.com/remiemonet) : enhancements in BridJ's GCC demangler
-  * [Kazó Csaba](http://kazocsaba.blogspot.com/) : bug reports + patches for JavaCL (kernel binaries, reduction utilities...)
-  * Jeff Palmer : moderation of [the mailing list](http://groups.google.com/group/nativelibs4java) and support to JavaCL users
-  * [Bob Boothby](http://bbboblog.blogspot.com/) : Mandelbrot demo in JavaCL
-  * [Samuel Audet](http://www.ok.ctrl.titech.ac.jp/~saudet/) : advice + support to JavaCL users
-  * Countless bug reporters on both the [issue tracker](./NativeLibs4Java.md) and the [http://code.google.com/p/jnaerator/issues/list?can=1&sort=reporter&colspec=Reporter+Status+Summary JNAerator issue tracker](http://code.google.com/p/nativelibs4java/issues/list?can=1&sort=reporter&colspec=Reporter+Status+Summary).
+  * [Rémi Emonet](https://twitter.com/remiemonet) : enhancements in BridJ's GCC demangler
+  * [Kazó Csaba](https://kazocsaba.blogspot.com/) : bug reports + patches for JavaCL (kernel binaries, reduction utilities...)
+  * Jeff Palmer : moderation of [the mailing list](https://groups.google.com/group/nativelibs4java) and support to JavaCL users
+  * [Bob Boothby](https://bbboblog.blogspot.com/) : Mandelbrot demo in JavaCL
+  * [Samuel Audet](https://www.ok.ctrl.titech.ac.jp/~saudet/) : advice + support to JavaCL users
+  * Countless bug reporters on both the [issue tracker](./NativeLibs4Java.md) and the [https://github.com/nativelibs4java/JNAeratorissues/list?can=1&sort=reporter&colspec=Reporter+Status+Summary JNAerator issue tracker](https://code.google.com/p/nativelibs4java/issues/list?can=1&sort=reporter&colspec=Reporter+Status+Summary).
 
 [Wonder how to help ? Read this page !](./HowToHelp.md)
 
@@ -24,19 +24,19 @@ Olivier Chafik (author of [BridJ], [http://code.google.com/p/jnaerator/ JNAerato
   * NeZetiC (donation of a Sun Ultra 5 computer so I can work on the BridJ+dyncall Sparc port)
 
 While I'm working on these projects for the fun of it on my free time, I have bills to pay and a startup to care of (and that startup isn't paying the bills yet...). Any donation will be greatly appreciated :
-  <a href="http://sourceforge.net/donate/index.php?group_id=266856"><img src="http://images.sourceforge.net/images/project-support.jpg" width="88" height="32" border="0" alt="Become a sponsor" /></a>
+  <a href="https://sourceforge.net/donate/index.php?group_id=266856"><img src="https://images.sourceforge.net/images/project-support.jpg" width="88" height="32" border="0" alt="Become a sponsor" /></a>
 
 ##  Projects Used 
 
 BridJ uses the following libraries :
-  * [dyncall], an excellent lightweight FFI library distributed under [http://dyncall.org/license.shtml an ISC-style license](http://dyncall.org) (reproduced below). 
-  Daniel Adler and Tassilo Philipp (authors of [dyncall](http://dyncall.org/)) have been very supportive and kindly accepted and/or adapted most if not all of the patches I submitted to them, many thanks !
+  * [dyncall], an excellent lightweight FFI library distributed under [an ISC-style license](https://dyncall.org/license.shtml) (reproduced below). 
+  Daniel Adler and Tassilo Philipp (authors of [dyncall](https://dyncall.org/)) have been very supportive and kindly accepted and/or adapted most if not all of the patches I submitted to them, many thanks !
   To patch dyncall with BridJ's modifications, type :
 ```bash
-wget http://nativelibs4java.googlecode.com/svn/trunk/libraries/Runtime/BridJ/admin/patch_dyncall.sh
+wget https://nativelibs4java.googlecode.com/svn/trunk/libraries/Runtime/BridJ/admin/patch_dyncall.sh
 bash patch_dyncall.sh dyncall
 ```
-  * [ASM], a Java code generation library distributed under [http://asm.ow2.org/license.html a 3-clauses BSD-style license](http://asm.ow2.org/) (reproduced below).
+  * [ASM], a Java code generation library distributed under [a 3-clauses BSD-style license](https://asm.ow2.org/license.html) (reproduced below).
 
 Note that BridJ ships with these libraries, so you don't need to put them in the path or install them to your system : *BridJ's JAR file is self-contained.*
 
@@ -68,9 +68,9 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ###  dyncall License (2-clauses BSD-like) 
 
-[dyncall](http://dyncall.org) is redistributed in binary form in BridJ's binary downloads an in its source tree, and in source form in its source tree.
+[dyncall](https://dyncall.org) is redistributed in binary form in BridJ's binary downloads an in its source tree, and in source form in its source tree.
 
-It is originally distributed under an [ISC-style license](./an.md) (see [http://en.wikipedia.org/wiki/ISC_license Wikipedia's page about the ISC license](http://dyncall.org/license.shtml)) :
+It is originally distributed under an [ISC-style license](https://dyncall.org/license.shtml) (see [Wikipedia's page about the ISC license](https://en.wikipedia.org/wiki/ISC_license)) :
 
 ```
 Copyright (c) 2007-2010 
@@ -92,9 +92,9 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 ###  ASM License (3-clauses BSD-like) 
 
-[ASM](http://asm.ow2.org/) is redistributed in binary form in BridJ's binary downloads.
+[ASM](https://asm.ow2.org/) is redistributed in binary form in BridJ's binary downloads.
 
-It is originally distributed under a [BSD-style license](./3-clauses.md) (see [http://en.wikipedia.org/wiki/BSD_Licence Wikipedia's page about the BSD license](http://asm.ow2.org/license.html)) :
+It is originally distributed under a [BSD-style license](https://asm.ow2.org/license.html) (see [Wikipedia's page about the BSD license](https://en.wikipedia.org/wiki/BSD_Licence)) :
 
 ```
 Copyright (c) 2000-2005 INRIA, France Telecom

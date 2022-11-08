@@ -82,7 +82,7 @@ Makes sure the generated functions return what we expect (result based on input 
 ### Running Cobertura
 
 It's easy to create a test coverage report by yourself if you [build BridJ from sources](./Build.md) :
-```
+```bash
 mvn cobertura:cobertura site
 ```
 The coverage report is then in `target/site/cobertura`.
@@ -92,14 +92,14 @@ The coverage report is then in `target/site/cobertura`.
 Every once in a while, we publish test coverage reports of the development version of BridJ.
 If you want up-to-date reports, you should rather build BridJ from sources and look at the preceding section.
 
-[BridJ's Latest Published Cobertura Report](http://nativelibs4java.sourceforge.net/sites/nl4j-runtime-parent/bridj/cobertura/)
+[BridJ's Latest Published Cobertura Report](https://nativelibs4java.sourceforge.net/sites/nl4j-runtime-parent/bridj/cobertura/)
 
 Quick links within this report :
 
-[Pointer](http://nativelibs4java.sourceforge.net/sites/nl4j-runtime-parent/bridj/cobertura/org.bridj.Pointer.html)
-[PointerIO](http://nativelibs4java.sourceforge.net/sites/nl4j-runtime-parent/bridj/cobertura/org.bridj.PointerIO.html)
-[CommonPointerIOs](http://nativelibs4java.sourceforge.net/sites/nl4j-runtime-parent/bridj/cobertura/org.bridj.CommonPointerIOs.html)
-[BridJ](http://nativelibs4java.sourceforge.net/sites/nl4j-runtime-parent/bridj/cobertura/org.bridj.BridJ.html)
-[CRuntime](http://nativelibs4java.sourceforge.net/sites/nl4j-runtime-parent/bridj/cobertura/org.bridj.CRuntime.html)
-[CPPRuntime](http://nativelibs4java.sourceforge.net/sites/nl4j-runtime-parent/bridj/cobertura/org.bridj.cpp.CPPRuntime.html)
-[MethodCallInfo](http://nativelibs4java.sourceforge.net/sites/nl4j-runtime-parent/bridj/cobertura/org.bridj.MethodCallInfo.html)
+* [Pointer](https://nativelibs4java.sourceforge.net/sites/nl4j-runtime-parent/bridj/cobertura/org.bridj.Pointer.html)
+* [PointerIO](https://nativelibs4java.sourceforge.net/sites/nl4j-runtime-parent/bridj/cobertura/org.bridj.PointerIO.html)
+* [CommonPointerIOs](https://nativelibs4java.sourceforge.net/sites/nl4j-runtime-parent/bridj/cobertura/org.bridj.CommonPointerIOs.html)
+* [BridJ](https://nativelibs4java.sourceforge.net/sites/nl4j-runtime-parent/bridj/cobertura/org.bridj.BridJ.html)
+* [CRuntime](https://nativelibs4java.sourceforge.net/sites/nl4j-runtime-parent/bridj/cobertura/org.bridj.CRuntime.html)
+* [CPPRuntime](https://nativelibs4java.sourceforge.net/sites/nl4j-runtime-parent/bridj/cobertura/org.bridj.cpp.CPPRuntime.html)
+* [MethodCallInfo](https://nativelibs4java.sourceforge.net/sites/nl4j-runtime-parent/bridj/cobertura/org.bridj.MethodCallInfo.html)

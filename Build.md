@@ -10,15 +10,25 @@ It will take some time, so you'll want to have a coffee during the build (if you
 
 Subsequent builds will be much quicker (see next section), and can be launched from your Maven-aware IDE of choice.
 
-  * First, [install Maven](http://maven.apache.org/download.html).
-  * Checkout [nativelibs4java files](http://code.google.com/p/nativelibs4java/source/browse/#svn/trunk/libraries) :
-    ```
-svn checkout http://nativelibs4java.googlecode.com/svn/trunk/libraries nativelibs4java
-cd nativelibs4java
+  * First, install some basic build dependencies:
+
+```bash
+# On Debian Bullseye:
+sudo apt-get install maven mercurial gcc g++ cmake make openjdk-17-jdk
+```
+
+  * Checkout the sources:
+```bash
+git clone https://github.com/nativelibs4java/BridJ
+cd BridJ
 ```
   * Run the following Maven command :
-    ```
-mvn install -Dmaven.test.skip=true
+```bash
+mvn clean install
+
+# Some tests might fail: let us know which ones / on which platform!
+# To ignore the failures, try again with:
+mvn clean install -DskipTests
 ```
 
 BridJ's JARs are in `Runtime/Bridj/target` (pick `bridj-x.x-SNAPSHOT.jar` if you don't have specific size needs).
@@ -31,25 +41,13 @@ BridJ's JARs are in `Runtime/Bridj/target` (pick `bridj-x.x-SNAPSHOT.jar` if you
 | `bridj-x.x-SNAPSHOT-unix-only.jar` | x | x |  |  | x |  |  | x | x | x | |
 | `bridj-x.x-SNAPSHOT-macosx-only.jar` | x | x |  |  | x |  |  | x |  |  | | 
 
-##  Incremental build 
+##  Porting to a new platform
 
-```bash
-cd Runtime/BridJ
-mvn clean install
-```
-
-##  Building BridJ's native library 
-
-TODO(ochafik): update this section
+TODO(ochafik): update this section w/ Docker / GitHub actions instructions.
 
 See README.md at the root of the repo.
 
-If it's not a platform already supported by BridJ, you must update `Runtime/BridJ/src/main/velocity/org/bridj/JNI.java` and Platform.java so it can find your binary at runtime (search for `getEmbeddedLibraryResource` in [http://code.google.com/p/nativelibs4java/source/browse/trunk/libraries/Runtime/BridJ/src/main/velocity/org/bridj/JNI.java]).
-
-To run the tests on your new binary :
-```
-mvn test
-```
+When building on a platform not supported by BridJ, you must update `getEmbeddedLibraryPaths` in [Platform.java](https://github.com/nativelibs4java/BridJ/blob/master/src/main/java/org/bridj/Platform.java) so it can find your binary at runtime (also check [JNI.java](https://github.com/nativelibs4java/BridJ/blob/master/src/main/velocity/org/bridj/JNI.java) for good measure).
 
 ##  About BridJ's source code 
 

@@ -2,7 +2,7 @@
 
 BridJ is a young project that opens many doors in the Java interop world, but exploring all these doors will require a lot of help. 
 
-We describe here some of the projects on which we would love to mentor students or passionate individuals, should they be sponsored through the [Google Summer of Code](http://code.google.com/intl/fr/soc/) program or not.
+We describe here some of the projects on which we would love to mentor students or passionate individuals, should they be sponsored through the [Google Summer of Code](https://code.google.com/intl/fr/soc/) program or not.
 
 
 
@@ -12,7 +12,7 @@ Please also see the [CurrentState] page for a list of features either in progres
 
 BridJ currently does not have any working Objective-C support.
 
-The [Rococoa](http://code.google.com/p/rococoa/) project did an awesome job of binding the Objective-C runtime, building on JNA.
+The [Rococoa](https://code.google.com/p/rococoa/) project did an awesome job of binding the Objective-C runtime, building on JNA.
 
 It would be feasible to do the same with BridJ (i.e. do a port of Rococoa from JNA to BridJ), but BridJ itself will need some work (it might not be dynamic enough).
 
@@ -27,7 +27,7 @@ This internship would require writing a code generator based on JNAerator.
 Possible steps :
   * test this technique using a test library and a test hand-written shadow library. Forward the calls to Java using JNI and validate the approach
   * get used to JNAerator's internals, write code generation engine to create the shadow definitions
-  * use the excellent [Dyncall](http://dyncall.org) native cross-platform build scripts (used by BridJ) to make the compilation of generated shadow libraries very easy (or even automatic, provided that the necessary build tools are detected locally)
+  * use the excellent [Dyncall](https://dyncall.org) native cross-platform build scripts (used by BridJ) to make the compilation of generated shadow libraries very easy (or even automatic, provided that the necessary build tools are detected locally)
 
 Final result :
 ```bash
@@ -39,7 +39,7 @@ Setting the `-Dorg.bridj.shadow=log` Java property will install a logging hooks 
 
 ##  JNA to BridJ Converter 
 
-Using the [compiler API](./Eclipse.md) (also see [http://publib.boulder.ibm.com/infocenter/iadthelp/v6r0/index.jsp?topic=/org.eclipse.jdt.doc.isv/guide/jdt_api_manip.htm here](http://www.jarvana.com/jarvana/view/org/eclipse/jdt/doc/isv/3.2.1-r321_v20060907/isv-3.2.1-r321_v20060907.jar!/reference/api/org/eclipse/jdt/core/dom/AST.html)), one could create a Java code converter between JNA and BridJ client code to *convert existing JNA bindings to BridJ bindings* (please note that with JNAerator it is trivial to create BridJ bindings from scratch, though).
+Using the [compiler API](./Eclipse.md) (also see [https://publib.boulder.ibm.com/infocenter/iadthelp/v6r0/index.jsp?topic=/org.eclipse.jdt.doc.isv/guide/jdt_api_manip.htm here](https://www.jarvana.com/jarvana/view/org/eclipse/jdt/doc/isv/3.2.1-r321_v20060907/isv-3.2.1-r321_v20060907.jar!/reference/api/org/eclipse/jdt/core/dom/AST.html)), one could create a Java code converter between JNA and BridJ client code to *convert existing JNA bindings to BridJ bindings* (please note that with JNAerator it is trivial to create BridJ bindings from scratch, though).
 
 As JNA does not use generics and BridJ does, some amount of type inference will be needed, and in general pattern matching on the Java DOM will be used.
 
@@ -47,7 +47,7 @@ The code rewrite logic could be generalized, maybe using a Scala DSL or some sor
 
 ##  BridJ / .NET 
 
-A Java to Mono proof-of-concept binding [was done some while ago, using the Mono C API](http://ochafik.free.fr/blog/?p=165).
+A Java to Mono proof-of-concept binding [was done some while ago, using the Mono C API](https://ochafik.free.fr/blog/?p=165).
 
 Here, we're targetting the Microsoft .NET runtime, which does not have such a clean C API. Hence, we need to write one :-)
 
@@ -55,7 +55,7 @@ Using the BridJ modular architecture, the ultimate goal is to have C# / CLR clas
 
 Dark points are around mixed GC interaction (GC from the JVM vs. .NET GC), crossed inheritance and bridge performance.
 
-The [ASM](./Java.md) and [http://msdn.microsoft.com/en-us/library/system.reflection.emit.aspx .NET Emit](http://asm.ow2.org/) frameworks will also be put to high use.
+The [ASM](./Java.md) and [https://msdn.microsoft.com/en-us/library/system.reflection.emit.aspx .NET Emit](https://asm.ow2.org/) frameworks will also be put to high use.
 
 ##  C++ to Java Converter (STARTED) 
 
@@ -71,7 +71,7 @@ The JNAerator parser will require fixes to support the C / C++ syntax completely
 
 This is a other approach to the C++ / Java interoperability problem.
 
-On the model of Microsoft's [C++/CLI language](http://en.wikipedia.org/wiki/C%2B%2B/CLI), which retains full C++ compatibility while adding support for .NET/CLR objects manipulation, one could add JVM objects creation to C++.
+On the model of Microsoft's [C++/CLI language](https://en.wikipedia.org/wiki/C%2B%2B/CLI), which retains full C++ compatibility while adding support for .NET/CLR objects manipulation, one could add JVM objects creation to C++.
 
 This is a big project that can be split in more than one internships.
 
@@ -83,7 +83,7 @@ Here are its milestones :
 
 As Java has no value types (besides primitives), we could even allow the dot notation to be used instead of the arrow notation when calling methods or referencing fields of Java references.
 
-Using some or all of the [C++0x's new syntaxes] (such as the [http://en.wikipedia.org/wiki/C%2B%2B0x#Type_inference new auto keyword](http://en.wikipedia.org/wiki/C%2B%2B0x) :
+Using some or all of the [C++0x's new syntaxes] (such as the [https://en.wikipedia.org/wiki/C%2B%2B0x#Type_inference new auto keyword](https://en.wikipedia.org/wiki/C%2B%2B0x) :
 ```c#
 using namespace java::util;
 using namespace java::io;

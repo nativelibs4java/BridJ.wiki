@@ -25,7 +25,7 @@ Please make sure to also read the [FAQ](./FAQ.md)
 
 BridJ structs were designed to be performant and easy to use.
 
-Using [JNAerator](http://code.google.com/p/jnaerator/) to create them out of C definitions is strongly advised.
+Using [JNAerator](https://github.com/nativelibs4java/JNAerator) to create them out of C definitions is strongly advised.
 
 C code :
 ```c

@@ -3,12 +3,12 @@
 
 ##  Anatomy of a pointer 
 
-Please read through the [Pointer class' Javadoc](http://nativelibs4java.sourceforge.net/bridj/api/stable/org/bridj/Pointer.html).
+Please read through the [Pointer class' Javadoc](https://nativelibs4java.sourceforge.net/bridj/api/stable/org/bridj/Pointer.html).
 
 In BridJ, each pointer exposes the following data :
   * a peer, which is the long value of the memory address it points to. It is never equal to zero (the NULL pointer is represented with the Java null value).
   * a target type, which is null for `Pointer<?>` instances and Integer.class for `Pointer<Integer>` instances.
-  * a byte order (as for [buffers](./NIO.md)), which states whether data will be read from this pointer in [http://en.wikipedia.org/wiki/Endianness big endian or little endian](http://download.oracle.com/docs/cd/E17409_01/javase/6/docs/api/java/nio/ByteBuffer.html) mode
+  * a byte order (as for [buffers](./NIO.md)), which states whether data will be read from this pointer in [https://en.wikipedia.org/wiki/Endianness big endian or little endian](https://download.oracle.com/docs/cd/E17409_01/javase/6/docs/api/java/nio/ByteBuffer.html) mode
 
 ##  Reading / Writing data 
 
@@ -123,7 +123,7 @@ for (byte c : pString) {
     else
         length++;
 ```
-(note that you can read a C string from a pointer with the method [Pointer.getCString()](http://nativelibs4java.sourceforge.net/bridj/api/stable/org/bridj/Pointer.html#getCString()))
+(note that you can read a C string from a pointer with the method [Pointer.getCString()](https://nativelibs4java.sourceforge.net/bridj/api/stable/org/bridj/Pointer.html#getCString()))
 
 ##  Typed pointers 
 
@@ -137,7 +137,7 @@ TODO
 
 ##  Endianness 
 
-With the method [Pointer.order(ByteOrder)](http://nativelibs4java.sourceforge.net/bridj/api/stable/org/bridj/Pointer.html#order(java.nio.ByteOrder)), it is possible to create a clone of a pointer that uses a different byte order to read and write to / from memory.
+With the method [Pointer.order(ByteOrder)](https://nativelibs4java.sourceforge.net/bridj/api/stable/org/bridj/Pointer.html#order(java.nio.ByteOrder)), it is possible to create a clone of a pointer that uses a different byte order to read and write to / from memory.
 
 ##  Casting 
 

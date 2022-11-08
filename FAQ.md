@@ -3,9 +3,9 @@
 
 ##  What is BridJ ? 
 
-BridJ is a library that lets you call [C], [CPlusPlus C++] and [ObjectiveC Objective-C](./CLanguage.md) libraries from Java as if you were writing native code. It is a recent alternative to [JNA](http://jna.dev.java.net).
+BridJ is a library that lets you call [C], [CPlusPlus C++] and [ObjectiveC Objective-C](./CLanguage.md) libraries from Java as if you were writing native code. It is a recent alternative to [JNA](https://jna.dev.java.net).
 
-With the help of [JNAerator], it provides [TypeMapping clean and unambiguous mappings](http://jnaerator.googlecode.com/) to C/C++ code and a very straightforward and highly typed API to manipulate pointers, classes, structs, unions...
+With the help of [JNAerator], it provides [TypeMapping clean and unambiguous mappings](https://github.com/nativelibs4java/JNAerator) to C/C++ code and a very straightforward and highly typed API to manipulate pointers, classes, structs, unions...
 
 It bridges Java's gap when it comes to native-world interoperability.
 
@@ -102,17 +102,17 @@ Please read [HowToHelp](./HowToHelp.md).
 
 BridJ is released as a self-contained JAR.
 
-However, it includes a copy of the [ASM] library and its native library are statically linked with a modified version of [http://dyncall.org Dyncall](http://asm.ow2.org/).
+However, it includes a copy of the [ASM] library and its native library are statically linked with a modified version of [https://dyncall.org Dyncall](https://asm.ow2.org/).
 
 More details here : [CreditsAndLicense](./CreditsAndLicense.md).
 
 ##  How do I bind C / C++ function / struct / class / type XXX with BridJ ? 
 
-Just paste your C header [into JNAerator](http://jnaerator.sourceforge.net/webstart/JNAerator/JNAeratorStudio.jnlp), choose BridJ as runtime and click on JNAerate.
+Just paste your C header into [JNAerator](https://github.com/nativelibs4java/JNAerator), choose BridJ as runtime and click on JNAerate.
 
 ##  Where can I get support for BridJ ? 
 
-On [NativeLibs4Java's mailing-list](http://groups.google.com/group/nativelibs4java).
+On [NativeLibs4Java's mailing-list](https://groups.google.com/group/nativelibs4java).
 
 ##  How is BridJ different from... 
 
@@ -148,7 +148,7 @@ Where JNA wins over BridJ :
   * JNA is Java 1.4 compatible (while BridJ requires Java 1.5+)
   * JNA is mature and stable, used by *many* projects
   * BridJ supports less platforms (Windows 32/64, MacOS X Universal, Linux x86/amd64 for now)
-  * BridJ interfaces are harder to write by hand than JNA's. But [JNAerator](http://jnaerator.googlecode.com/) supports both JNA and BridJ outputs (with BridJ output being less verbose because there's only one way to bind things), so you won't need to write any interface by hand anyway.
+  * BridJ interfaces are harder to write by hand than JNA's. But [JNAerator](https://github.com/nativelibs4java/JNAerator) supports both JNA and BridJ outputs (with BridJ output being less verbose because there's only one way to bind things), so you won't need to write any interface by hand anyway.
   * JNA has tons of working examples
 
 ###  SWIG 
@@ -165,6 +165,6 @@ SWIG's advantages:
 
 ##  Who is using BridJ ? 
 
-  * [JavaCL](http://javacl.googlecode.com/) has an experimental port to BridJ (over from JNA) which is fully functional.
+  * [JavaCL](https://javacl.googlecode.com/) has an experimental port to BridJ (over from JNA) which is fully functional.
 
 Please let us know if you want your project to be listed here :-)

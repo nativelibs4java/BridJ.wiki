@@ -17,7 +17,7 @@ public:
 };
 ```
 
-Its BridJ bindings are easy to write, but it is advised to use [JNAerator](http://code.google.com/p/jnaerator/) to create them, nevertheless :
+Its BridJ bindings are easy to write, but it is advised to use [JNAerator](https://github.com/nativelibs4java/JNAerator) to create them, nevertheless :
 ```java
 import org.bridj.*;
 import static org.bridj.Pointer.*;
@@ -52,7 +52,7 @@ Pointer<TestClass> pTest = pointerTo(test);
 ```java
 int result = test.testVirtualAdd(1, 2);
 ```
-  * Experimental support for C++ class templates (JNAerator is not yet compatible with this feature, so you'll have to write the template bindings by hand for now ; see [CPPTemplateTest](http://code.google.com/p/nativelibs4java/source/browse/trunk/libraries/Runtime/BridJ/src/test/java/org/bridj/CPPTemplateTest.java))
+  * Experimental support for C++ class templates (JNAerator is not yet compatible with this feature, so you'll have to write the template bindings by hand for now ; see [CPPTemplateTest](https://github.com/nativelibs4java/BridJ/blob/master//src/test/java/org/bridj/CPPTemplateTest.java))
   * Subclassing C++ classes from Java, with virtual methods overrides :
   And you can now derive from `TestClass` in Java very naturally :
 ```java

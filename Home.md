@@ -1,7 +1,7 @@
 Welcome to BridJ's wiki!
 
   * [FAQ](./FAQ.md)
-  * Javadoc : [Pointer](http://nativelibs4java.sourceforge.net/bridj/api/development/org/bridj/Pointer.html) | [Full](http://nativelibs4java.sourceforge.net/bridj/api/development/)
+  * Javadoc : [Pointer](https://nativelibs4java.sourceforge.net/bridj/api/development/org/bridj/Pointer.html) | [Full](https://nativelibs4java.sourceforge.net/bridj/api/development/)
   * [Download / Use](./Download.md)
   * [Credits and License](./CreditsAndLicense.md)
   * Project
@@ -21,4 +21,4 @@ Welcome to BridJ's wiki!
   * Hands On
     * [Build](./Build.md)
     * [AutomatedTests](./AutomatedTests.md)
-    * [JavaDoc](http://nativelibs4java.sourceforge.net/bridj/api/stable/)
+    * [JavaDoc](https://nativelibs4java.sourceforge.net/bridj/api/stable/)
