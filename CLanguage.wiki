@@ -1,9 +1,0 @@
-#summary C support in BridJ
-#sidebar TOCWiki
-<wiki:toc max_depth="3" />
-
-Please see [CurrentState CurrentState].
-
-BridJ supports functions, callbacks (Java to native, native to java), enums, pointers, structs, globals...
-
-See [TypeMapping TypeMapping] for more information.
