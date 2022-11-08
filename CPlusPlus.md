@@ -1,0 +1,74 @@
+# C++ support in BridJ
+[TOC]
+
+Also read [CurrentState] and [TypeMapping TypeMapping](./CurrentState.md) for more details.
+
+##  Example of C++ class 
+
+Let's use the following C++ class throughout this page :
+```c++
+#ifndef TEST_EXPORT
+#define TEST_EXPORT
+#endif
+class TEST_EXPORT TestClass {
+public:
+    virtual ~TestClass();
+    virtual int testVirtualAdd(int a, int b);
+};
+```
+
+Its BridJ bindings are easy to write, but it is advised to use [JNAerator](http://code.google.com/p/jnaerator/) to create them, nevertheless :
+```java
+import org.bridj.*;
+import static org.bridj.Pointer.*;
+
+public static class TestClass extends CPPObject {
+	@Virtual(0) 
+	public native int testVirtualAdd(int a, int b);
+};
+```
+
+##  Runtime support 
+
+###  Supported compilers 
+
+  * GCC 4.x (& Intel C++ Compiler)
+  * Visual C++ 9.0
+
+###  Supported platforms 
+
+All of BridJ's supported platforms (see [CurrentState](./CurrentState.md)).
+
+##  Language support 
+
+###  Supported features 
+
+  * Creating C++ class instances :
+```java
+TestClass test = new TestClass();
+Pointer<TestClass> pTest = pointerTo(test);
+```
+  * Calling C++ methods (including virtual and static ones, varargs) :
+```java
+int result = test.testVirtualAdd(1, 2);
+```
+  * Experimental support for C++ class templates (JNAerator is not yet compatible with this feature, so you'll have to write the template bindings by hand for now ; see [CPPTemplateTest](http://code.google.com/p/nativelibs4java/source/browse/trunk/libraries/Runtime/BridJ/src/test/java/org/bridj/CPPTemplateTest.java))
+  * Subclassing C++ classes from Java, with virtual methods overrides :
+  And you can now derive from `TestClass` in Java very naturally :
+```java
+TestClass test = new TestClass() {
+	@Override
+	public int testVirtualAdd(int a, int b) {
+		return a + b;
+	}
+};
+```
+  The only known limitation so far is that you cannot call super.testVirtualAdd from the overridden method yet (but this is worked on and should be possible in the next release).
+
+###  Features not supported 
+
+  * Exceptions !
+  * Multiple inheritance
+  * Virtual inheritance (not to be confused with virtual methods, which are supported)
+  * Function and method templates (only class templates are (partially) supported for now)
+...
