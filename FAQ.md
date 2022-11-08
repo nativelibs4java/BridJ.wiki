@@ -3,7 +3,7 @@
 
 ##  What is BridJ ? 
 
-BridJ is a library that lets you call [C], [CPlusPlus C++] and [ObjectiveC Objective-C](./CLanguage) libraries from Java as if you were writing native code. It is a recent alternative to [JNA](https://jna.dev.java.net).
+BridJ is a library that lets you call [C](./CLanguage), [C++](./CPlusPlus) and [Objective-C](./ObjectiveC) libraries from Java as if you were writing native code. It is a recent alternative to [JNA](https://jna.dev.java.net).
 
 With the help of [JNAerator], it provides [TypeMapping clean and unambiguous mappings](https://github.com/nativelibs4java/JNAerator) to C/C++ code and a very straightforward and highly typed API to manipulate pointers, classes, structs, unions...
 
@@ -121,10 +121,11 @@ On [NativeLibs4Java's mailing-list](https://groups.google.com/group/nativelibs4j
 Things BridJ aims at doing better than JNA :
   * BridJ is BSD-licensed (while JNA is LGPL)
   * [Supports C++](./CPlusPlus) (really : virtual methods, inheritance, templates...)
-  * Vastly better structs : lightweight, fast (one or two orders of magnitude faster to create), without any data duplication
-  * Better performance for most function calls : 
+  * [Supports Objective-C](./ObjectiveC), although block support is currently disabled
+  * Better structs : lightweight, fast (one or two orders of magnitude faster to create), without any data duplication
+  * Better performance in some cases:
     * Direct mode is the default
-    * Some calls are optimized with assembly code to reach near-JNI performance
+    * (disabled) Some calls are optimized with assembly code to reach near-JNI performance
   * [Supports COM](./COM) (special case of C++ support) : lets you use "real" Windows APIs (IShellFolder, ITaskBarList3...)
   * [Cleaner API](./TypeMapping) with Java 1.5 generics : 
     * [Iterable and typed `Pointer<T>`](./Pointers)
