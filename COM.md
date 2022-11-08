@@ -1,5 +1,5 @@
 # COM support in BridJ
-[TOC]
+
 
 ##  Introduction 
 

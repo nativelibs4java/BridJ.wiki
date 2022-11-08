@@ -1,5 +1,5 @@
 # BridJ's Frequently Asked Questions
-[TOC]
+
 
 ##  What is BridJ ? 
 

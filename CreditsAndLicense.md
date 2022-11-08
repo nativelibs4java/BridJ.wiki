@@ -1,5 +1,5 @@
 # List of dependencies, contributors and sponsors
-[TOC]
+
 
 ##  Main author 
 

@@ -1,5 +1,5 @@
 # Summary of Java / C++ type mapping with BridJ
-[TOC]
+
 
 ##  Introduction 
 

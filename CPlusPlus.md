@@ -1,5 +1,5 @@
 # C++ support in BridJ
-[TOC]
+
 
 Also read [CurrentState] and [TypeMapping TypeMapping](./CurrentState.md) for more details.
 

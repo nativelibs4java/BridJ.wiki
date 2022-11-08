@@ -1,5 +1,5 @@
 # How to help with the development of BridJ
-[TOC]
+
 
 ##  Introduction 
 

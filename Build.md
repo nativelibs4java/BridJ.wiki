@@ -1,5 +1,5 @@
 # How to build BridJ
-[TOC]
+
 
 BridJ is built as part of the NativeLibs4Java sub-projects.
 

@@ -1,5 +1,5 @@
 # Current State of the BridJ project
-[TOC]
+
 
 Display [the CHANGELOG](http://code.google.com/p/nativelibs4java/source/browse/trunk/libraries/Runtime/BridJ/CHANGELOG)
 

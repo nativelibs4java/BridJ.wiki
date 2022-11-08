@@ -1,5 +1,5 @@
 # Details about BridJ's design
-[TOC]
+
 
 ##  Introduction 
 

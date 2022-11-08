@@ -4,7 +4,7 @@ BridJ is a young project that opens many doors in the Java interop world, but ex
 
 We describe here some of the projects on which we would love to mentor students or passionate individuals, should they be sponsored through the [Google Summer of Code](http://code.google.com/intl/fr/soc/) program or not.
 
-[TOC]
+
 
 Please also see the [CurrentState] page for a list of features either in progress or planned, and the [HowToHelp HowToHelp](./CurrentState.md) for more general ideas on how to help the BridJ / NativeLibs4Java / JNAerator projects.
 

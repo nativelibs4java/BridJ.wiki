@@ -1,5 +1,5 @@
 # How to use BridJ from Scala
-[TOC]
+
 
 ##  Introduction 
 

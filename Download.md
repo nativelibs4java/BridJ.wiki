@@ -1,5 +1,5 @@
 # Links to download BridJ
-[TOC]
+
 
 It is advised to use Maven or sbt to manage dependencies automatically.
   * Download JARs : [Section](./Downloads.md) or [http://nativelibs4java.sourceforge.net/maven/com/nativelibs4java/bridj/ Binary snapshots](http://code.google.com/p/bridj/downloads/list)

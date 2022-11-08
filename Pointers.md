@@ -1,5 +1,5 @@
 # How to use pointers in BridJ
-[TOC]
+
 
 ##  Anatomy of a pointer 
 

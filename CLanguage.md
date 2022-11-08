@@ -1,5 +1,5 @@
 # C support in BridJ
-[TOC]
+
 
 Please see [CurrentState](./CurrentState.md).
 

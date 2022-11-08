@@ -1,5 +1,5 @@
 # Description of BridJ's automated tests and links to coverage reports
-[TOC]
+
 
 ## BridJ's Automated Tests
 
