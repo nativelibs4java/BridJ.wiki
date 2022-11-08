@@ -1,5 +1,5 @@
   * [FAQ](./FAQ.md)
-  * Javadoc : [Pointer] | [http://nativelibs4java.sourceforge.net/bridj/api/development/ Full](http://nativelibs4java.sourceforge.net/bridj/api/development/org/bridj/Pointer.html)
+  * Javadoc : [Pointer](http://nativelibs4java.sourceforge.net/bridj/api/development/org/bridj/Pointer.html) | [Full](http://nativelibs4java.sourceforge.net/bridj/api/development/)
   * [Download / Use](./Download.md)
   * [Credits and License](./CreditsAndLicense.md)
   * Project
