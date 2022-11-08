@@ -2,7 +2,8 @@
 
 
 It is advised to use Maven or sbt to manage dependencies automatically.
-  * Download JARs : [Section](./Downloads) or [https://nativelibs4java.sourceforge.net/maven/com/nativelibs4java/bridj/ Binary snapshots](https://code.google.com/p/bridj/downloads/list)
+  * Download from the [Releases](https://github.com/nativelibs4java/BridJ/releases) page
+    * For legacy versions, look at the [old Maven repo](https://nativelibs4java.sourceforge.net/maven/com/nativelibs4java/bridj/) or the [old Downloads page](https://code.google.com/p/bridj/downloads/list)
   * Use with Maven :
 ```xml
 <repositories>
@@ -15,20 +16,18 @@ It is advised to use Maven or sbt to manage dependencies automatically.
   <dependency>
 	<groupId>com.nativelibs4java</groupId>
 	<artifactId>bridj</artifactId>
-	<version>0.4</version>
+	<version>0.7.0</version>
+	<!-- <version>0.8.0-SNAPSHOT</version> -->
 	<scope>compile</scope>
   </dependency>
 </dependencies>
 ```
   * Use with sbt :
 ```scala
-import sbt._
+resolvers += Resolver.sonatypeRepo("snapshots")
 
-class Project(info: ProjectInfo) extends DefaultProject(info)
-{
-  val nativelibs4javaRepo = "NativeLibs4Java Repository" at "https://nativelibs4java.sourceforge.net/maven/"
-  val bridj = "com.nativelibs4java" % "bridj" % "0.4-SNAPSHOT"
-}
+libraryDependencies += "com.nativelibs4java" % "bridj" % "0.7.0"
+// libraryDependencies += "com.nativelibs4java" % "bridj" % "0.8.0-SNAPSHOT"
 ```
 
-[can try BridJ quickly](./You) through [JNAerator](https://github.com/nativelibs4java/JNAerator) (just select "BridJ" in the "Runtime" combobox).
+You can try BridJ quickly through [JNAerator](https://github.com/nativelibs4java/JNAerator) (just select "BridJ" in the "Runtime" combobox).
