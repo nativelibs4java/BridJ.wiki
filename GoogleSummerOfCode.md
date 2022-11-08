@@ -6,7 +6,7 @@ We describe here some of the projects on which we would love to mentor students 
 
 
 
-Please also see the [CurrentState] page for a list of features either in progress or planned, and the [HowToHelp HowToHelp](./CurrentState) for more general ideas on how to help the BridJ / NativeLibs4Java / JNAerator projects.
+Please also see the [CurrentState](./CurrentState) page for a list of features either in progress or planned, and the [HowToHelp](./HowToHelp) for more general ideas on how to help the BridJ / NativeLibs4Java / JNAerator projects.
 
 ##  Library interceptor generator 
 

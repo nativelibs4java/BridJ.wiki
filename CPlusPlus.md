@@ -1,7 +1,6 @@
 # C++ support in BridJ
 
-
-Also read [CurrentState] and [TypeMapping TypeMapping](./CurrentState) for more details.
+Also read [CurrentState](./CurrentState) and [TypeMapping](./TypeMapping) for more details.
 
 ##  Example of C++ class 
 
