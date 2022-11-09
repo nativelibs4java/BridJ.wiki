@@ -4,6 +4,8 @@ It is advised to use Maven or sbt to manage dependencies automatically.
 
 "Snapshots" are the latest deployed development version, e.g. 0.8.0-SNAPSHOT is the development version that will eventually lead to the 0.8.0 release version.
 
+BridJ has several build artefacts, refer to the [Build](./Build) page for more details (in general the default artefact will be enough, but you might want one with C support only, or with only Unix support, to save size).
+
 ## Maven
 
 ```xml
