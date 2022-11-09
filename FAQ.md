@@ -5,7 +5,7 @@
 
 BridJ is a library that lets you call [C](./CLanguage), [C++](./CPlusPlus) and [Objective-C](./ObjectiveC) libraries from Java as if you were writing native code. It is a recent alternative to [JNA](https://jna.dev.java.net).
 
-With the help of [JNAerator], it provides [TypeMapping clean and unambiguous mappings](https://github.com/nativelibs4java/JNAerator) to C/C++ code and a very straightforward and highly typed API to manipulate pointers, classes, structs, unions...
+With the help of [JNAerator](https://github.com/nativelibs4java/JNAerator), it provides [clean and unambiguous mappings](./TypeMapping) to C/C++ code and a very straightforward and highly typed API to manipulate pointers, classes, structs, unions...
 
 It bridges Java's gap when it comes to native-world interoperability.
 
